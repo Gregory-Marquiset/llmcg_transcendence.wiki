@@ -1,0 +1,16 @@
+Welcome to the **ft_transcendence (Dec 2025) Wiki**.
+
+This wiki centralizes the essentials to **understand**, **develop**, and **test** our **ft_transcendence** web application: a platform that **gamifies the 42 cursus** through **challenges between students**, progression systems, and fair competition.
+
+---
+
+## 📚 Content
+
+### 🌟 Introduction & Goals
+- [[Introduction and Goals]]: what the project is, why we build it, the MVP scope, and what we must be able to demo.
+
+### 🔎 Detail Section
+- [[Detail Section]]: stack overview, environment setup, architecture notes, security (WAF/Vault), observability (Grafana/ELK), and testing practices.
+
+### 🗺️ Development Strategy & Contribution
+- [[Development Strategy and Contribution]]: workflow, CI/CD approach, PR rules, and collaboration conventions.
