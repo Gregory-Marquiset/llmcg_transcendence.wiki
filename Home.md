@@ -14,3 +14,22 @@ This wiki centralizes the essentials to **understand**, **develop**, and **test*
 
 ### 🗺️ Development Strategy & Contribution
 - [[Development Strategy and Contribution]]: workflow, CI/CD approach, PR rules, and collaboration conventions.
+
+---
+
+## 👥 Contributor
+
+<p align="center">
+  <a href="https://profile.intra.42.fr/users/lobriott">
+    <img src="https://badge.mediaplus.ma/darkblue/lobriott?1337Badge=off&UM6P=off" alt="Lou's 42 Badge" />
+  </a>
+  <a href="https://profile.intra.42.fr/users/lzaengel">
+    <img src="https://badge.mediaplus.ma/darkblue/lzaengel?1337Badge=off&UM6P=off" alt="Liam's 42 Badge" />
+  </a>
+  <a href="https://profile.intra.42.fr/users/cdutel">
+    <img src="https://badge.mediaplus.ma/darkblue/cdutel?1337Badge=off&UM6P=off" alt="Charles's 42 Badge" />
+  </a>
+  <a href="https://profile.intra.42.fr/users/gmarquis">
+    <img src="https://badge.mediaplus.ma/darkblue/gmarquis?1337Badge=off&UM6P=off" alt="Greg's 42 stats" />
+  </a>
+</p>
