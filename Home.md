@@ -33,3 +33,5 @@ This wiki centralizes the essentials to **understand**, **develop**, and **test*
     <img alt="Greg's 42 stats" src="https://badge.mediaplus.ma/darkblue/gmarquis?1337Badge=off&UM6P=off" />
   </a>
 </p>
+
+Thanks especially to the cats, soon we will all be transcended by the power of [the flower of knowledge](https://www.youtube.com/watch?v=uwmeH6Rnj2E)
