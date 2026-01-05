@@ -26,6 +26,9 @@ This wiki centralizes the essentials to **understand**, **develop**, and **test*
   <a href="https://profile.intra.42.fr/users/lzaengel">
     <img alt="Liam's 42 stats" src="https://badge.mediaplus.ma/darkblue/lzaengel?1337Badge=off&UM6P=off" />
   </a>
+  <a href="https://profile.intra.42.fr/users/mda-cunh">
+    <img alt="Mathieu's 42 stats" src="https://badge.mediaplus.ma/darkblue/mda-cunh?1337Badge=off&UM6P=off" />
+  </a>
   <a href="https://profile.intra.42.fr/users/cdutel">
     <img alt="Charles's 42 stats" src="https://badge.mediaplus.ma/darkblue/cdutel?1337Badge=off&UM6P=off" />
   </a>
